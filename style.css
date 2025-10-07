@@ -1,0 +1,93 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #181c24;
+  margin: 0;
+  padding: 20px;
+  color: #e3eaf7;
+}
+
+.container {
+  max-width: 400px;
+  margin: auto;
+  background: linear-gradient(135deg, #232b39 60%, #2d3a4b 100%);
+  padding: 24px; /* reduced padding */
+  border-radius: 16px;
+  box-shadow: 0 6px 24px rgba(20, 24, 38, 0.28);
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 16px; /* tighter spacing */
+  font-size: 1.5em;
+  color: #ffffff;
+  font-weight: 700;
+}
+
+label {
+  display: block;
+  margin-bottom: 4px; /* tighter */
+  font-weight: 600;
+  color: #dce6f9;
+}
+
+input, select {
+  width: 100%;
+  padding: 8px 10px; /* reduced padding */
+  margin-bottom: 10px; /* tighter */
+  border: 1.5px solid #3a4a6b;
+  border-radius: 6px;
+  background: #232b39;
+  color: #e3eaf7;
+  font-size: 0.95em;
+  transition: border 0.2s, background 0.2s;
+  box-sizing: border-box;
+}
+
+input:focus, select:focus {
+  border-color: #7ab8ff;
+  outline: none;
+  background: #2d3a4b;
+}
+
+meter {
+  width: 100%;
+  height: 8px; /* smaller */
+  margin-bottom: 12px;
+  background: #2d3a4b;
+  border-radius: 6px;
+}
+
+.error {
+  color: #ffb3b3;
+  font-size: 0.9em;
+  margin-bottom: 10px;
+  text-align: left;
+  min-height: 18px;
+}
+
+/* Button Container */
+.button-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+button {
+  flex: 1;
+  background: linear-gradient(90deg, #357ab8 60%, #4a90e2 100%);
+  color: #fff;
+  padding: 10px 0; /* smaller */
+  border: none;
+  border-radius: 6px;
+  font-size: 1em;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 2px 6px rgba(74, 144, 226, 0.13);
+  transition: background 0.2s, box-shadow 0.2s;
+}
+
+button:hover {
+  background: linear-gradient(90deg, #4a90e2 60%, #357ab8 100%);
+  box-shadow: 0 3px 12px rgba(74, 144, 226, 0.18);
+}
